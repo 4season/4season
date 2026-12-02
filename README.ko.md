@@ -37,7 +37,7 @@
 
 ## 현재 연구 경험
 
-현재 백석대학교 Brain–AI Interface Lab에서 김민기 교수님의 지도로 연구 훈련을 받고 있습니다.
+현재 백석대학교 Brain–AI Interface Lab에서 연구 훈련에 참여하고 있습니다.
 
 - 교차검증한 집단 벡터로 M1 spike에서 팔 뻗기 방향 디코딩 ([Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding))
 - Blackrock Cerebus/BOSS로 spike 파형 확인 및 실습 데이터의 PCA 기반 spike sorting
