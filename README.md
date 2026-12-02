@@ -29,9 +29,10 @@ These questions began with my own experience of processing information different
 ## Research Interests
 
 - Environmental and internal-state changes and brain dynamics
+- Neural decoding and brain–computer interfaces (BCI)
 - Neural dynamics of neurological and psychiatric disorders; computational psychiatry
 - Modeling neural responses to pharmacological intervention (pharmacodynamics) (long-term interest)
-- Closed-loop neurostimulation and neural decoding (BCI) (long-term interest)
+- Closed-loop neurostimulation (long-term interest)
 - Biologically plausible multiscale computational models (long-term interest)
 
 ## Current Research Experience
