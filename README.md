@@ -40,7 +40,7 @@ These questions began with my own experience of processing information different
 I am currently an undergraduate research trainee in the Brain–AI Interface Lab at Baekseok University. My current activities include:
 
 - Decoding reach direction from M1 spikes with a cross-validated population vector ([Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding))
-- Inspecting spike waveforms in Blackrock Cerebus/BOSS and PCA-based spike sorting on lab training data
+- Inspecting spike waveforms in Blackrock Central/BOSS and PCA-based spike sorting on lab training data
 - Reviewing papers in computational neuroscience and neural data analysis
 - Participating in journal discussions
 - Learning foundational workflows for neural data preprocessing
@@ -113,7 +113,7 @@ These are not skills I claim to have mastered; they are tools I am **learning** 
 </p>
 
 - Learning directional tuning and population-vector decoding by implementing them in Julia on public monkey M1 data
-- Learning PCA-based spike sorting by inspecting waveforms from practice recordings in Blackrock Cerebus Central and BOSS
+- Learning PCA-based spike sorting by inspecting waveforms from practice recordings in Blackrock Central and BOSS
 
 ### Machine Learning (learning through projects)
 
