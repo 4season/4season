@@ -8,7 +8,7 @@
 
 <p align="center">
   졸업 예정 컴퓨터공학 전공 학부생<br>
-  뇌 동역학 · 신경·정신질환 · 신경조절 · 계산 모델링
+  BCI · 뇌 동역학 · 신경·정신질환 · 신경조절 · 계산 모델링
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@
 
 ## 연구 관심 분야
 
-- 외부 환경·내부 상태의 변화와 뇌의 동역학
 - 신경 디코딩과 뇌–컴퓨터 인터페이스(BCI)
+- 외부 환경·내부 상태의 변화와 뇌의 동역학
 - 신경·정신질환의 신경 동역학과 계산정신의학
 - 약리학적 개입의 신경 반응 모델링(약력학)(장기 관심)
 - 폐루프 신경 자극(장기 관심)
@@ -100,32 +100,53 @@ CNN으로 알약 이미지를 분류한 뒤, 예측 결과를 성분 및 병용�
 
 HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트입니다. GraphQL API를 이용해 GitHub 프로젝트 정보를 자동으로 동기화합니다.
 
-## 기술 기반
+## 기술 기반 (공부 중)
 
-### 핵심 프로그래밍 및 분석
+능숙하게 다룬다는 뜻이 아니라, 실습과 프로젝트에서 사용해 보며 **공부하고 있는** 도구들입니다.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
-
-### 연구 및 개발 도구
+### 신경 데이터 분석 · BCI (실습하며 공부 중)
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 </p>
 
-그 밖에 프로젝트를 통해 MATLAB, Julia, Rust, Go, JavaScript, Node.js를 사용한 경험이 있습니다.
+- Julia로 공개 원숭이 M1 데이터에 방향 튜닝·집단 벡터 디코딩을 구현해 보며 공부 중
+- Blackrock Cerebus Central·BOSS로 연습용 기록의 스파이크 파형을 살펴보고, PCA 기반 스파이크 정렬을 익히는 중
+
+### 머신러닝 (프로젝트에서 사용해 보며 공부 중)
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow%2FKeras-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+</p>
+
+- PyTorch(ConvDDI), TensorFlow/Keras(sobdm-project), scikit-learn·Pandas(TrendXiv)
+
+### 프로그래밍 언어
+
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</p>
+
+- 주로 사용하며 공부 중: Python, Julia
+- 프로젝트에서 사용해 봄: Go·Rust(Magnolia, TrendXiv), JavaScript(junho.art, Zotero 플러그인)
+- 기초 학습: C/C++, MATLAB
+
+### 개발 도구
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+</p>
 
 ## 현재 학습 목표
 

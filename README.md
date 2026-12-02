@@ -8,7 +8,7 @@
 
 <p align="center">
   Computer Engineering Undergraduate (graduating Feb 2027)<br>
-  Brain Dynamics · Neurological and Psychiatric Disorders · Neuromodulation · Computational Modeling
+  BCI · Brain Dynamics · Neurological and Psychiatric Disorders · Neuromodulation · Computational Modeling
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@ These questions began with my own experience of processing information different
 
 ## Research Interests
 
-- Environmental and internal-state changes and brain dynamics
 - Neural decoding and brain–computer interfaces (BCI)
+- Environmental and internal-state changes and brain dynamics
 - Neural dynamics of neurological and psychiatric disorders; computational psychiatry
 - Modeling neural responses to pharmacological intervention (pharmacodynamics) (long-term interest)
 - Closed-loop neurostimulation (long-term interest)
@@ -100,32 +100,53 @@ An open-source Zotero 10 plugin that turns a paper collection into a reading pla
 
 A responsive research portfolio website developed with HTML, CSS, and JavaScript, with automated GitHub project synchronization through the GraphQL API.
 
-## Technical Foundation
+## Technical Foundation (Learning)
 
-### Core Programming and Analysis
+These are not skills I claim to have mastered; they are tools I am **learning** by using them in practice exercises and projects.
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
-
-### Research and Development Tools
+### Neural Data Analysis · BCI (learning through practice)
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 </p>
 
-Additional project experience includes MATLAB, Julia, Rust, Go, JavaScript, and Node.js.
+- Learning directional tuning and population-vector decoding by implementing them in Julia on public monkey M1 data
+- Learning PCA-based spike sorting by inspecting waveforms from practice recordings in Blackrock Cerebus Central and BOSS
+
+### Machine Learning (learning through projects)
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow%2FKeras-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+</p>
+
+- PyTorch (ConvDDI), TensorFlow/Keras (sobdm-project), scikit-learn and Pandas (TrendXiv)
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</p>
+
+- Mainly using and learning: Python, Julia
+- Used in projects: Go and Rust (Magnolia, TrendXiv), JavaScript (junho.art, Zotero plugin)
+- Basic coursework/self-study: C/C++, MATLAB
+
+### Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+</p>
 
 ## Current Learning Goals
 
