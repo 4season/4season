@@ -84,9 +84,13 @@ CNN으로 알약 이미지를 분류한 뒤, 예측 결과를 성분 및 병용�
 
 운행, 교통, 날씨와 주기적 시간 특성을 통합한 MLP 기반 버스 도착 예측 프로젝트입니다. 서로 독립적으로 수집된 데이터의 시간 정렬과 표현 방식에 중점을 두었습니다.
 
-### [Magnolia](https://github.com/4season/Magnolia)
+### [Magnolia](https://github.com/4season/Magnolia) (진행 중)
 
 알림 데이터를 처리하고 카카오톡으로 전달하는 API 서버와 Android 애플리케이션입니다.
+
+### Voice mind (진행 중)
+
+음성학적 특징을 활용한 우울 위험도 추정 머신러닝 모델입니다.
 
 ### [zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)
 

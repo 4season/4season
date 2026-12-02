@@ -84,9 +84,13 @@ A CNN-based pill-image classification pipeline linked to ingredient and contrain
 
 An MLP-based bus-arrival prediction project integrating operational, traffic, weather, and cyclic temporal features, with a focus on aligning independently collected data sources.
 
-### [Magnolia](https://github.com/4season/Magnolia)
+### [Magnolia](https://github.com/4season/Magnolia) (in progress)
 
 An API server and Android application for processing notifications and forwarding them to KakaoTalk.
+
+### Voice mind (in progress)
+
+A machine-learning model for estimating depression risk from phonetic speech features.
 
 ### [zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)
 
