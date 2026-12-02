@@ -100,11 +100,11 @@ CNN으로 알약 이미지를 분류한 뒤, 예측 결과를 성분 및 병용�
 
 HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트입니다. GraphQL API를 이용해 GitHub 프로젝트 정보를 자동으로 동기화합니다.
 
-## 기술 기반 (공부 중)
+## 기술 기반 (배우는 중)
 
-능숙하게 다룬다는 뜻이 아니라, 실습과 프로젝트에서 사용해 보며 **공부하고 있는** 도구들입니다.
+능숙하게 다룬다는 뜻이 아니라, 실습과 프로젝트에서 사용해 보며 **배우고 있는** 도구들입니다.
 
-### 신경 데이터 분석 · BCI (실습하며 공부 중)
+### 신경 데이터 분석 · BCI (실습하며 배우는 중)
 
 <p>
   <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white"/>
@@ -112,10 +112,10 @@ HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 </p>
 
-- Julia로 공개 원숭이 M1 데이터에 방향 튜닝·집단 벡터 디코딩을 구현해 보며 공부 중
+- Julia로 공개 원숭이 M1 데이터에 방향 튜닝·집단 벡터 디코딩을 구현해 보며 배우는 중
 - Blackrock Central·BOSS로 연습용 기록의 스파이크 파형을 살펴보고, PCA 기반 스파이크 정렬을 익히는 중
 
-### 머신러닝 (프로젝트에서 사용해 보며 공부 중)
+### 머신러닝 (프로젝트에서 사용해 보며 배우는 중)
 
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
@@ -135,7 +135,7 @@ HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square"/>
 </p>
 
-- 주로 사용하며 공부 중: Python, Julia
+- 주로 사용하며 배우는 중: Python, Julia
 - 프로젝트에서 사용해 봄: Go·Rust(Magnolia, TrendXiv), JavaScript(junho.art, Zotero 플러그인)
 - 기초 학습: C/C++, MATLAB
 
