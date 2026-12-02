@@ -110,10 +110,12 @@ HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트
   <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square"/>
 </p>
 
 - Julia로 공개 원숭이 M1 데이터에 방향 튜닝·집단 벡터 디코딩을 구현해 보며 배우는 중
 - Blackrock Central·BOSS로 연습용 기록의 스파이크 파형을 살펴보고, PCA 기반 스파이크 정렬을 익히는 중
+- MATLAB으로 신경 데이터 분석을 배우는 중
 
 ### 머신러닝 (프로젝트에서 사용해 보며 배우는 중)
 
@@ -132,12 +134,11 @@ HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square"/>
 </p>
 
 - 주로 사용하며 배우는 중: Python, Julia
 - 프로젝트에서 사용해 봄: Go·Rust(Magnolia, TrendXiv), JavaScript(junho.art, Zotero 플러그인)
-- 기초 학습: C/C++, MATLAB
+- 기초 학습: C/C++
 
 ### 개발 도구
 

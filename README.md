@@ -110,10 +110,12 @@ These are not skills I claim to have mastered; they are tools I am **learning** 
   <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square"/>
 </p>
 
 - Learning directional tuning and population-vector decoding by implementing them in Julia on public monkey M1 data
 - Learning PCA-based spike sorting by inspecting waveforms from practice recordings in Blackrock Central and BOSS
+- Learning neural data analysis in MATLAB
 
 ### Machine Learning (learning through projects)
 
@@ -132,12 +134,11 @@ These are not skills I claim to have mastered; they are tools I am **learning** 
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square"/>
 </p>
 
 - Mainly using and learning: Python, Julia
 - Used in projects: Go and Rust (Magnolia, TrendXiv), JavaScript (junho.art, Zotero plugin)
-- Basic coursework/self-study: C/C++, MATLAB
+- Basic coursework/self-study: C/C++
 
 ### Development Tools
 
