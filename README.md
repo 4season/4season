@@ -7,8 +7,8 @@
 </h2>
 
 <p align="center">
-  Aspiring Researcher in Computer Engineering<br>
-  Computational Neuroscience · Learning and Decision-Making · Computational Psychiatry
+  Computer Engineering Undergraduate (graduating Feb 2027)<br>
+  Brain Dynamics · Neurological and Psychiatric Disorders · Neuromodulation · Computational Modeling
 </p>
 
 <p align="center">
@@ -20,17 +20,19 @@
 
 ## Hello, I'm Junho Heo 👋
 
-I am an aspiring researcher studying Computer Engineering, interested in computational neuroscience, brain network modeling, human learning and decision-making, and computational psychiatry.
+I am a Computer Engineering undergraduate graduating in February 2027. I want to understand how changes in the external environment and internal state, as well as neurological and psychiatric disorders, affect brain dynamics. Beyond that, I want to explore from a computational perspective how pharmacological intervention and closed-loop neurostimulation can modulate disease-related changes in the nervous system.
 
-My experiences with variations in attention, arousal, and learning efficiency led me to ask why the same person may process information differently across internal states and why individuals can show different cognitive and behavioral patterns. I hope to study these questions using computational models, behavioral data, and neural data, while treating personal experience as a source of research questions rather than scientific evidence.
+Ultimately, I hope to become a researcher who uses biologically plausible computational models to connect phenomena across levels, from microscopic neural mechanisms to the pathophysiology of brain disorders, and validates them together with experimental data.
+
+These questions began with my own experience of processing information differently across states of attention and arousal. I treat that experience as a source of research questions to be tested, not as scientific evidence.
 
 ## Research Interests
 
-- Computational neuroscience
-- Brain network modeling
-- Neural and behavioral data analysis
-- Human learning, generalization, and decision-making
-- Computational psychiatry
+- Environmental and internal-state changes and brain dynamics
+- Neural dynamics of neurological and psychiatric disorders; computational psychiatry
+- Modeling neural responses to pharmacological intervention (pharmacodynamics) (long-term interest)
+- Closed-loop neurostimulation and neural decoding (BCI) (long-term interest)
+- Biologically plausible multiscale computational models (long-term interest)
 
 ## Current Research Experience
 
@@ -43,15 +45,15 @@ I am currently an undergraduate research trainee in the Brain–AI Interface Lab
 - Learning foundational workflows for neural data preprocessing
 - Contributing to early-stage research-question development and analysis-environment setup
 
-## Current Research Direction
+## Questions I Am Curious About
 
-I am particularly interested in understanding:
+I am still learning the foundations, but these are the questions that interest me:
 
-- How attention and arousal influence learning, inference, and decision-making
-- How the brain integrates sensory evidence with prior knowledge
-- How learning and generalization emerge from interactions across brain networks
-- How changes in neural computation may lead to behavioral differences and psychiatric symptoms
-- How computational models can explain both within-person variability and individual differences
+- How changes in internal states such as arousal and attention alter the dynamics of neural circuits and brain networks
+- Which microscopic neural mechanisms give rise to the altered dynamics seen in neurological and psychiatric disorders
+- How drugs, acting at receptor and cellular levels, change circuit-level dynamics
+- How closed-loop neurostimulation can estimate neural states in real time and modulate disease-related changes
+- Whether phenomena at different levels (cells, circuits, networks, behavior) can be linked in one model and validated with experimental data
 
 ## Main Project
 
@@ -84,6 +86,10 @@ An MLP-based bus-arrival prediction project integrating operational, traffic, we
 ### [Magnolia](https://github.com/4season/Magnolia)
 
 An API server and Android application for processing notifications and forwarding them to KakaoTalk.
+
+### [zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)
+
+An open-source Zotero 10 plugin that turns a paper collection into a reading planner, with reading order, reading-status tracking, and an Eisenhower (urgent/important) layout.
 
 ### [junho.art](https://github.com/4season/junho.art)
 
@@ -118,11 +124,11 @@ Additional project experience includes MATLAB, Julia, Rust, Go, JavaScript, and 
 
 ## Current Learning Goals
 
-- Brain computational modeling
-- Brain imaging analysis
-- Probabilistic modeling
-- Reinforcement learning and decision-making
-- Mathematical modeling of neural and cognitive processes
+- Neural dynamics models (spiking neuron and neural population models)
+- Dynamical systems theory and probabilistic modeling
+- Computational models of reinforcement learning and decision-making
+- Foundations of pharmacodynamic modeling
+- Closed-loop control and real-time neural signal processing
 
 ## Contact
 
