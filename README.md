@@ -39,7 +39,7 @@ These questions began with my own experience of processing information different
 
 I am currently an undergraduate research trainee in the Brain–AI Interface Lab at Baekseok University. My current activities include:
 
-- Decoding reach direction from M1 spikes with a cross-validated population vector ([Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding))
+- Decoding reach direction from M1 spikes with a cross-validated population vector
 - Inspecting spike waveforms in Blackrock Central/BOSS and PCA-based spike sorting on lab training data
 - Reviewing papers in computational neuroscience and neural data analysis
 - Participating in journal discussions
