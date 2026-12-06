@@ -68,7 +68,7 @@
 - **[TrendXiv](https://github.com/4season/TrendXiv)**: arXiv 컴퓨터과학 논문 약 82,000편의 단기 관심도 분류 (시간 분할 검증, 데이터 누출 통제)
 - **[ConvDDI](https://github.com/4season/ConvDDI)**: CNN 알약 이미지 분류와 병용금기 데이터베이스 조회를 연결한 파이프라인
 - **[sobdm-project](https://github.com/4season/sobdm-project)**: 운행·교통·날씨·주기적 시간 특성을 활용한 MLP 버스 도착 예측
-- **[Magnolia](https://github.com/4season/Magnolia)** (진행 중): 알림을 처리해 카카오톡으로 전달하는 API 서버와 Android 앱
+- **[Magnolia](https://github.com/4season/Magnolia)** (일시중단): 알림을 처리해 카카오톡으로 전달하는 API 서버와 Android 앱
 - **[zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)**: 논문 읽기 순서·상태를 관리하는 오픈소스 Zotero 10 플러그인
 - **[junho.art](https://github.com/4season/junho.art)**: GitHub GraphQL API로 프로젝트를 동기화하는 연구 포트폴리오 웹사이트
 

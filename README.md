@@ -68,7 +68,7 @@ I am still learning the foundations, but these are the questions that interest m
 - **[TrendXiv](https://github.com/4season/TrendXiv)**: Short-term attention classification for ~82,000 arXiv CS papers (temporal validation, leakage control)
 - **[ConvDDI](https://github.com/4season/ConvDDI)**: CNN pill-image classification linked to contraindication database lookup
 - **[sobdm-project](https://github.com/4season/sobdm-project)**: MLP bus-arrival prediction with operational, traffic, weather, and cyclic time features
-- **[Magnolia](https://github.com/4season/Magnolia)** (in progress): An API server and Android app that forward processed notifications to KakaoTalk
+- **[Magnolia](https://github.com/4season/Magnolia)** (on hold): An API server and Android app that forward processed notifications to KakaoTalk
 - **[zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)**: An open-source Zotero 10 plugin for planning reading order and tracking reading status
 - **[junho.art](https://github.com/4season/junho.art)**: A research portfolio website that syncs GitHub projects via the GraphQL API
 
