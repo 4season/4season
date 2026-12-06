@@ -56,49 +56,21 @@ I am still learning the foundations, but these are the questions that interest m
 - How closed-loop neurostimulation can estimate neural states in real time and modulate disease-related changes
 - Whether phenomena at different levels (cells, circuits, networks, behavior) can be linked in one model and validated with experimental data
 
-## Main Project
+## Projects
 
-### [Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)
+### Neuroscience · Mental Health
 
-<a href="https://github.com/Brain-AI-Interface-lab/Population-vector-decoding"><img src="https://raw.githubusercontent.com/Brain-AI-Interface-lab/Population-vector-decoding/main/outputs/population_vector/pv_direction_mean_tet.gif" width="380" align="right" alt="Population vectors for eight reach directions"/></a>
+- **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: Directional tuning and cross-validated population-vector decoding applied to public monkey M1 reaching data (Flint et al., 2012), in Julia
+- **Voice Mind**: A self-screening web service that estimates depressive tendency from acoustic speech features (capstone design, 2-person team · Bronze Prize, Smart IT Creative Work Competition)
 
-Directional tuning and population-vector decoding (Georgopoulos et al., 1982, 1986) applied to public monkey M1 reaching data (Flint et al., 2012), written in Julia.
+### Software · Machine Learning
 
-- Cosine tuning fitted on per-direction mean rates; 34 of 82 units tuned (R² ≥ 0.7)
-- Cross-validated population vector: median error 12° from the target (direction-averaged), 59% 8-way accuracy on single trials (chance 12.5%)
-- Time-resolved analysis: the population vector grows about 100 ms before hand speed
-
-<br clear="right"/>
-
-## Selected Projects
-
-### [TrendXiv](https://github.com/4season/TrendXiv)
-
-A machine-learning pipeline for classifying short-term attention levels of approximately 82,000 arXiv computer-science papers. The project emphasizes temporal validation, data-leakage control, and analysis of model dependence on subject-category features.
-
-### [ConvDDI](https://github.com/4season/ConvDDI)
-
-A CNN-based pill-image classification pipeline linked to ingredient and contraindication databases for rule-based drug–drug interaction checking.
-
-### [sobdm-project](https://github.com/4season/sobdm-project)
-
-An MLP-based bus-arrival prediction project integrating operational, traffic, weather, and cyclic temporal features, with a focus on aligning independently collected data sources.
-
-### [Magnolia](https://github.com/4season/Magnolia) (in progress)
-
-An API server and Android application for processing notifications and forwarding them to KakaoTalk.
-
-### Voice mind (in progress)
-
-A machine-learning model for estimating depression risk from phonetic speech features.
-
-### [zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)
-
-An open-source Zotero 10 plugin that turns a paper collection into a reading planner, with reading order, reading-status tracking, and an Eisenhower (urgent/important) layout.
-
-### [junho.art](https://github.com/4season/junho.art)
-
-A responsive research portfolio website developed with HTML, CSS, and JavaScript, with automated GitHub project synchronization through the GraphQL API.
+- **[TrendXiv](https://github.com/4season/TrendXiv)**: Short-term attention classification for ~82,000 arXiv CS papers (temporal validation, leakage control)
+- **[ConvDDI](https://github.com/4season/ConvDDI)**: CNN pill-image classification linked to contraindication database lookup
+- **[sobdm-project](https://github.com/4season/sobdm-project)**: MLP bus-arrival prediction with operational, traffic, weather, and cyclic time features
+- **[Magnolia](https://github.com/4season/Magnolia)** (in progress): An API server and Android app that forward processed notifications to KakaoTalk
+- **[zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)**: An open-source Zotero 10 plugin for planning reading order and tracking reading status
+- **[junho.art](https://github.com/4season/junho.art)**: A research portfolio website that syncs GitHub projects via the GraphQL API
 
 ## Technical Foundation (Learning)
 

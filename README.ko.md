@@ -56,49 +56,21 @@
 - 폐루프 신경 자극은 신경 상태를 실시간으로 추정해 질환에 따른 변화를 어떻게 조절할 수 있는가
 - 서로 다른 수준(세포·회로·네트워크·행동)의 현상을 하나의 모델로 연결하고 실험 데이터로 검증할 수 있는가
 
-## 메인 프로젝트
+## 프로젝트
 
-### [Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)
+### 신경과학 · 정신건강
 
-<a href="https://github.com/Brain-AI-Interface-lab/Population-vector-decoding"><img src="https://raw.githubusercontent.com/Brain-AI-Interface-lab/Population-vector-decoding/main/outputs/population_vector/pv_direction_mean_tet.gif" width="380" align="right" alt="8개 방향의 집단 벡터"/></a>
+- **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: 공개 원숭이 M1 reaching 데이터(Flint et al., 2012)에 방향 튜닝과 교차검증 집단 벡터 디코딩을 적용해 본 Julia 프로젝트
+- **Voice Mind**: 음성의 음향 특징으로 우울 경향을 추정하는 자가점검 웹 서비스 (캡스톤 디자인, 2인 팀 · Smart IT 창작물 경진대회 동상)
 
-공개된 원숭이 M1 reaching 데이터(Flint et al., 2012)에 Georgopoulos et al.(1982, 1986)의 방향 튜닝과 집단 벡터 디코딩을 적용한 Julia 프로젝트입니다.
+### 소프트웨어 · 머신러닝
 
-- 방향별 평균 발화율로 코사인 튜닝 피팅, 82개 중 34개 unit 튜닝(R² ≥ 0.7)
-- 교차검증 집단 벡터: 방향별 평균 기준 목표 방향과의 오차 중앙값 12°, 단일 trial 8방향 정답률 59%(우연 수준 12.5%)
-- 시간에 따른 분석: 집단 벡터가 손 속도보다 약 100 ms 먼저 커짐
-
-<br clear="right"/>
-
-## 주요 프로젝트
-
-### [TrendXiv](https://github.com/4season/TrendXiv)
-
-약 82,000편의 arXiv 컴퓨터과학 논문을 대상으로 단기 관심도 수준을 분류한 머신러닝 파이프라인입니다. 시간 분할 검증, 데이터 누출 통제, 주제 분야 특성에 대한 모델 의존성 분석에 중점을 두었습니다.
-
-### [ConvDDI](https://github.com/4season/ConvDDI)
-
-CNN으로 알약 이미지를 분류한 뒤, 예측 결과를 성분 및 병용금기 데이터베이스와 연결하여 규칙 기반으로 약물 간 병용금기를 확인하는 파이프라인입니다.
-
-### [sobdm-project](https://github.com/4season/sobdm-project)
-
-운행, 교통, 날씨와 주기적 시간 특성을 통합한 MLP 기반 버스 도착 예측 프로젝트입니다. 서로 독립적으로 수집된 데이터의 시간 정렬과 표현 방식에 중점을 두었습니다.
-
-### [Magnolia](https://github.com/4season/Magnolia) (진행 중)
-
-알림 데이터를 처리하고 카카오톡으로 전달하는 API 서버와 Android 애플리케이션입니다.
-
-### Voice mind (진행 중)
-
-음성학적 특징을 활용한 우울 위험도 추정 머신러닝 모델입니다.
-
-### [zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)
-
-논문 컬렉션을 읽기 순서, 읽기 상태, 긴급도·중요도(아이젠하워) 배치로 관리하는 Zotero 10 플러그인입니다. 오픈소스로 공개했습니다.
-
-### [junho.art](https://github.com/4season/junho.art)
-
-HTML, CSS, JavaScript로 개발한 반응형 연구 포트폴리오 웹사이트입니다. GraphQL API를 이용해 GitHub 프로젝트 정보를 자동으로 동기화합니다.
+- **[TrendXiv](https://github.com/4season/TrendXiv)**: arXiv 컴퓨터과학 논문 약 82,000편의 단기 관심도 분류 (시간 분할 검증, 데이터 누출 통제)
+- **[ConvDDI](https://github.com/4season/ConvDDI)**: CNN 알약 이미지 분류와 병용금기 데이터베이스 조회를 연결한 파이프라인
+- **[sobdm-project](https://github.com/4season/sobdm-project)**: 운행·교통·날씨·주기적 시간 특성을 활용한 MLP 버스 도착 예측
+- **[Magnolia](https://github.com/4season/Magnolia)** (진행 중): 알림을 처리해 카카오톡으로 전달하는 API 서버와 Android 앱
+- **[zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)**: 논문 읽기 순서·상태를 관리하는 오픈소스 Zotero 10 플러그인
+- **[junho.art](https://github.com/4season/junho.art)**: GitHub GraphQL API로 프로젝트를 동기화하는 연구 포트폴리오 웹사이트
 
 ## 기술 기반 (배우는 중)
 
