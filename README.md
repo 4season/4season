@@ -125,6 +125,7 @@ These are not skills I claim to have mastered; they are tools I am **learning** 
 ## Current Learning Goals
 
 - Neural dynamics models (spiking neuron and neural population models)
+- Spiking neural networks (SNNs): core concepts and key papers
 - Dynamical systems theory and probabilistic modeling
 - Computational models of reinforcement learning and decision-making
 - Foundations of pharmacodynamic modeling
