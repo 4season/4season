@@ -61,7 +61,7 @@
 ### 신경과학 · 정신건강
 
 - **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: 공개 원숭이 M1 reaching 데이터(Flint et al., 2012)에 방향 튜닝과 교차검증 집단 벡터 디코딩을 적용해 본 Julia 프로젝트
-- **Voice Mind**: 음성의 음향 특징으로 우울 경향을 추정하는 자가점검 웹 서비스 (캡스톤 디자인, 2인 팀 · Smart IT 창작물 경진대회 동상)
+- **[Voice Mind](https://github.com/4season/voice-mind)**: 음성의 음향 특징으로 우울 경향을 추정하는 자가점검 웹 서비스 (캡스톤 디자인, 2인 팀 · Smart IT 창작물 경진대회 동상)
 
 ### 소프트웨어 · 머신러닝
 

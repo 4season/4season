@@ -61,7 +61,7 @@ I am still learning the foundations, but these are the questions that interest m
 ### Neuroscience · Mental Health
 
 - **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: Directional tuning and cross-validated population-vector decoding applied to public monkey M1 reaching data (Flint et al., 2012), in Julia
-- **Voice Mind**: A self-screening web service that estimates depressive tendency from acoustic speech features (capstone design, 2-person team · Bronze Prize, Smart IT Creative Work Competition)
+- **[Voice Mind](https://github.com/4season/voice-mind)**: A self-screening web service that estimates depressive tendency from acoustic speech features (capstone design, 2-person team · Bronze Prize, Smart IT Creative Work Competition)
 
 ### Software · Machine Learning
 
