@@ -60,14 +60,14 @@ I am still learning the foundations, but these are the questions that interest m
 
 ### Neuroscience · Mental Health
 
-- **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: Directional tuning and cross-validated population-vector decoding applied to public monkey M1 reaching data (Flint et al., 2012), in Julia
-- **[Voice Mind](https://github.com/4season/voice-mind)**: A self-screening web service that estimates depressive tendency from acoustic speech features (capstone design, 2-person team · Bronze Prize, Smart IT Creative Work Competition)
+- **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: A Julia study project that guesses arm-reach direction from monkey motor-cortex neurons
+- **[Voice Mind](https://github.com/4season/voice-mind)**: A self-check that shows depressive tendency from your voice after three spoken answers (capstone, 2-person team · Bronze Prize, Smart IT Creative Work Competition)
 
-### Software · Machine Learning
+### AI · Software
 
-- **[TrendXiv](https://github.com/4season/TrendXiv)**: Short-term attention classification for ~82,000 arXiv CS papers (temporal validation, leakage control)
-- **[ConvDDI](https://github.com/4season/ConvDDI)**: CNN pill-image classification linked to contraindication database lookup
-- **[sobdm-project](https://github.com/4season/sobdm-project)**: MLP bus-arrival prediction with operational, traffic, weather, and cyclic time features
+- **[sobdm-project](https://github.com/4season/sobdm-project)**: An MLP that predicts when Seongnam bus 109 will arrive, using traffic, weather, and time of day
+- **[TrendXiv](https://github.com/4season/TrendXiv)**: Predicts how much attention a new arXiv paper will get over the next week
+- **[ConvDDI](https://github.com/4season/ConvDDI)**: Recognizes pills with a CNN and warns about combinations that should not be taken together
 - **[Magnolia](https://github.com/4season/Magnolia)** (on hold): An API server and Android app that forward processed notifications to KakaoTalk
 - **[zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)**: An open-source Zotero 10 plugin for planning reading order and tracking reading status
 - **[junho.art](https://github.com/4season/junho.art)**: A research portfolio website that syncs GitHub projects via the GraphQL API
@@ -134,4 +134,5 @@ These are not skills I claim to have mastered; they are tools I am **learning** 
 
 - Website: [junho.art](https://junho.art)
 - Email: [junho@junho.art](mailto:junho@junho.art)
+- University email: [junhoheo@bu.ac.kr](mailto:junhoheo@bu.ac.kr)
 - ORCID: [0009-0004-8594-9000](https://orcid.org/0009-0004-8594-9000)

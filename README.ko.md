@@ -60,14 +60,14 @@
 
 ### 신경과학 · 정신건강
 
-- **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: 공개 원숭이 M1 reaching 데이터(Flint et al., 2012)에 방향 튜닝과 교차검증 집단 벡터 디코딩을 적용해 본 Julia 프로젝트
-- **[Voice Mind](https://github.com/4season/voice-mind)**: 음성의 음향 특징으로 우울 경향을 추정하는 자가점검 웹 서비스 (캡스톤 디자인, 2인 팀 · Smart IT 창작물 경진대회 동상)
+- **[Population-vector-decoding](https://github.com/Brain-AI-Interface-lab/Population-vector-decoding)**: 원숭이 운동피질 뉴런들의 활동으로 팔 뻗는 방향을 맞혀 보는 Julia 학습 프로젝트
+- **[Voice Mind](https://github.com/4season/voice-mind)**: 세 가지 질문에 말로 답하면 목소리 특징으로 우울 경향을 보여 주는 자가점검 서비스 (캡스톤 디자인, 2인 팀 · Smart IT 창작물 경진대회 동상)
 
-### 소프트웨어 · 머신러닝
+### AI · 소프트웨어
 
-- **[TrendXiv](https://github.com/4season/TrendXiv)**: arXiv 컴퓨터과학 논문 약 82,000편의 단기 관심도 분류 (시간 분할 검증, 데이터 누출 통제)
-- **[ConvDDI](https://github.com/4season/ConvDDI)**: CNN 알약 이미지 분류와 병용금기 데이터베이스 조회를 연결한 파이프라인
-- **[sobdm-project](https://github.com/4season/sobdm-project)**: 운행·교통·날씨·주기적 시간 특성을 활용한 MLP 버스 도착 예측
+- **[sobdm-project](https://github.com/4season/sobdm-project)**: 교통량·날씨·시간대로 성남시 109번 버스 도착 시각을 예측하는 MLP 모델
+- **[TrendXiv](https://github.com/4season/TrendXiv)**: 새 arXiv 논문이 일주일 동안 얼마나 주목받을지 예측하는 머신러닝 프로젝트
+- **[ConvDDI](https://github.com/4season/ConvDDI)**: 약 이미지를 CNN으로 알아보고 함께 먹으면 안 되는 조합을 알려 주는 프로젝트
 - **[Magnolia](https://github.com/4season/Magnolia)** (일시중단): 알림을 처리해 카카오톡으로 전달하는 API 서버와 Android 앱
 - **[zotero-reading-shelf](https://github.com/4season/zotero-reading-shelf)**: 논문 읽기 순서·상태를 관리하는 오픈소스 Zotero 10 플러그인
 - **[junho.art](https://github.com/4season/junho.art)**: GitHub GraphQL API로 프로젝트를 동기화하는 연구 포트폴리오 웹사이트
@@ -134,5 +134,6 @@
 
 - 웹사이트: [junho.art](https://junho.art)
 - 이메일: [junho@junho.art](mailto:junho@junho.art)
+- 학교 이메일: [junhoheo@bu.ac.kr](mailto:junhoheo@bu.ac.kr)
 - ORCID: [0009-0004-8594-9000](https://orcid.org/0009-0004-8594-9000)
 
