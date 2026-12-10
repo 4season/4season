@@ -35,16 +35,14 @@ These questions began with my own experience of processing information different
 - Closed-loop neurostimulation (long-term interest)
 - Biologically plausible multiscale computational models (long-term interest)
 
-## Current Research Experience
+## On-campus Research Activities
 
-I am currently an undergraduate research trainee in the Brain–AI Interface Lab at Baekseok University. My current activities include:
+As an undergraduate at Baekseok University, I took part in the following research activities:
 
-- Decoding reach direction from M1 spikes with a cross-validated population vector
-- Inspecting spike waveforms in Blackrock Central/BOSS and PCA-based spike sorting on lab training data
-- Reviewing papers in computational neuroscience and neural data analysis
-- Participating in journal discussions
-- Learning foundational workflows for neural data preprocessing
-- Contributing to early-stage research-question development and analysis-environment setup
+- Implemented cross-validated population-vector decoding on public monkey M1 data
+- Inspected spike waveforms in Blackrock Central/BOSS and practiced PCA-based spike sorting on sample recordings
+- Reviewed papers in computational neuroscience and neural data analysis and joined journal discussions
+- Learned foundational workflows for neural data preprocessing
 
 ## Questions I Am Curious About
 
