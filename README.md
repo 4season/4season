@@ -28,6 +28,7 @@ These questions began with my own experience of processing information different
 
 ## Research Interests
 
+- Computational neuroscience
 - Neural decoding and brain–computer interfaces (BCI)
 - Environmental and internal-state changes and brain dynamics
 - Neural dynamics of neurological and psychiatric disorders; computational psychiatry
@@ -35,9 +36,9 @@ These questions began with my own experience of processing information different
 - Closed-loop neurostimulation (long-term interest)
 - Biologically plausible multiscale computational models (long-term interest)
 
-## On-campus Research Activities
+## Research Experience
 
-As an undergraduate at Baekseok University, I took part in the following research activities:
+At Baekseok University, I gained research experience through literature discussions and hands-on learning in computational neuroscience and neural data analysis:
 
 - Implemented cross-validated population-vector decoding on public monkey M1 data
 - Inspected spike waveforms in Blackrock Central/BOSS and practiced PCA-based spike sorting on sample recordings
